@@ -1,0 +1,51 @@
+<svg width="100%" viewBox="0 0 680 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00F5C4"/>
+      <stop offset="100%" style="stop-color:#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="wordmarkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FFFFFF"/>
+      <stop offset="60%" style="stop-color:#E2F4FF"/>
+      <stop offset="100%" style="stop-color:#00F5C4"/>
+    </linearGradient>
+    <linearGradient id="wGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00F5C4"/>
+      <stop offset="100%" style="stop-color:#0EA5E9"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Icon container -->
+  <rect x="280" y="40" width="120" height="120" rx="24" fill="none" stroke="url(#accentGrad)" stroke-width="1.5"/>
+
+  <!-- W mark inside icon — geometric sharp W -->
+  <g filter="url(#glow)">
+    <path d="M300 68 L316 112 L330 88 L344 112 L360 68" fill="none" stroke="url(#wGrad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Scan line inside icon -->
+  <line x1="284" y1="135" x2="396" y2="135" stroke="url(#accentGrad)" stroke-width="0.75" opacity="0.4"/>
+
+  <!-- Corner accents on icon -->
+  <path d="M280 56 L280 40 L296 40" fill="none" stroke="#00F5C4" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M384 40 L400 40 L400 56" fill="none" stroke="#00F5C4" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M400 144 L400 160 L384 160" fill="none" stroke="#0EA5E9" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M296 160 L280 160 L280 144" fill="none" stroke="#0EA5E9" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Wordmark -->
+  <text x="340" y="218" text-anchor="middle" font-family="'Arial Black', 'Impact', sans-serif" font-size="58" font-weight="900" letter-spacing="6" fill="url(#wordmarkGrad)">WANTRIX</text>
+
+  <!-- Underline accent bar -->
+  <rect x="200" y="229" width="280" height="2.5" rx="1.25" fill="url(#accentGrad)" opacity="0.9"/>
+
+  <!-- Tagline -->
+  <text x="340" y="260" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" letter-spacing="5" fill="#00F5C4" opacity="0.75">INTELLIGENT MARKETING</text>
+
+  <!-- Flanking dots -->
+  <circle cx="195" cy="259" r="2.5" fill="#00F5C4" opacity="0.6"/>
+  <circle cx="485" cy="259" r="2.5" fill="#0EA5E9" opacity="0.6"/>
+</svg>
